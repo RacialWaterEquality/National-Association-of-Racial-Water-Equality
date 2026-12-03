@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>National Association of Racial Water Equality | Home Page</title>
+    <link rel="stylesheet" href="Css\StyleSheet.css">
+    <link rel="icon" type="image/x-icon" href="OrganizationWebsiteImg/favicon/favicon.png">
+    <style>
+        .ImageEnlargeOnClickContainer {
+            position: fixed;
+            inset: 0;
+            z-index: 1000;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            box-sizing: border-box;
+            padding: 5vh 5vw;
+            background: rgb(0 0 0 / 85%);
+        }
+
+        #ExpandedImage {
+            width: auto !important;
+            max-width: 90vw;
+            max-height: 80vh;
+            object-fit: contain;
+        }
+
+        .ImageEnlargeOnClickContainer .closebtn {
+            border: 0;
+            background: transparent;
+        }
+
+        .MapsAndGraphsImages {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: flex-start;
+            justify-content: center;
+            gap: clamp(8px, 2vw, 40px);
+            width: 100%;
+        }
+
+        .MapsAndGraphsImages>div {
+            float: none;
+            flex: 1 1 400px;
+            max-width: 500px;
+            padding: 0;
+        }
+
+        .MapsAndGraphsImages img {
+            width: 100%;
+            height: min(350px, 70vw);
+            max-height: 350px;
+            object-fit: contain;
+        }
+    </style>
+</head>
+
+<body class="content-flow-page">
+    <header class="Hero">
+        <div class="Navbar">
+            <a href="TryingAgain.html">Home</a>
+            <div class="Dropdown">
+                <a href="Community.html" class="Dropbtn">Community Resources</a>
+                <div class="Dropdown-content">
+                    <a href="Leadership.html">Leadership</a>
+                    <a href="Staff.html">Staff</a>
+                    <a href="BecomeAVolunteer.html">Become a Volunteer</a>
+                </div>
+            </div>
+            <a href="About.html">About</a>
+            <a href="Contact.html">Contact</a>
+            <div class="Dropdown">
+                <a href="Donate.html" class="Dropbtn">Donate</a>
+                <div class="Dropdown-content">
+                    <a href="DonorsAppreciation.html">Donors Appreciation</a>
+                    <a href="DontationForm.html">Dontation Form</a>
+                </div>
+            </div>
+        </div>
+        <div id="Title">
+            About Environmental Racism
+        </div>
+        <img src="Images/Logo.png" alt="NARWE logo" id="Logo">
+        <!-- Video Background-->
+        <video autoplay muted loop id="myVideo" style="clip-path: url(#videoClip);">
+            <source src="Video/Waterx2.mp4" type="video/mp4">
+        </video>
+        <svg class="Wave" viewBox="0 0 1440 250">
+            <defs>
+                <clipPath id="videoClip" clipPathUnits="objectBoundingBox">
+                    <path d="M0 -0.8 H1.1 V01 C1.100 0.23 0.23 1.56 -.12 0.43 Z"></path>
+                </clipPath>
+            </defs>
+        </svg>
+    </header>
+    <div id="ProblemStatement">
+        <div class="ProblemStatementTitle"><b>Problem Statement</b></div>
+        <p>As of fall 2026, racial minority groups in Dayton, Ohio face a disproportional amount of water contamination
+            as opposed to communities with a low racialized demographic. Examples of environmental racism include: The
+            lead in Flint, Michigan’s water, the toxic petrochemical plants in Louisiana's “Cancer Alley,” the raw
+            sewage backing up into homes in Centreville, Illinois, and the oil and gas projects that overburden some
+            U.S. tribal reservations. Environmental racism is a <b>systemic issue</b>, and is defined by civil rights
+            leader Dr. Benjamin F. Chavis Jr. as the intentional
+            siting of polluting and waste facilities in communities primarily populated by African Americans, Latines,
+            Indigenous People, Asian Americans and Pacific Islanders, migrant farmworkers, and low-income workers.
+            Such communities are <b>disproportionately</b> exposed to pollutants, leading to increased risks of health
+            problems such as cancer and respiratory issues. <b>This is not a small problem—<em>75% of hazardous waste
+                    sites</em> in eight states are in
+                low-income communities of color.</b>
+        </p>
+    </div>
+    <div id="ProblemStatementWaveDivider">
+        <img src="Images/WaveDivider.png" width="900px" height="150px">
+    </div>
+    <div id="MapsAndGraphs">
+        <div class="MapsAndGraphsTitle"><b>Maps and Graphs About Environmental Racism</b></div>
+        <p>As of fall 2026, racial minority groups in Dayton, Ohio face a disproportional amount of water contamination
+            as opposed to communities with a low racialized demographic. Examples of environmental racism include: The
+            lead in Flint, Michigan’s water, the toxic petrochemical plants in Louisiana's “Cancer Alley,” the raw
+            sewage backing up into homes in Centreville, Illinois, and the oil and gas projects that overburden some
+            U.S. tribal reservations. Environmental racism is a <b>systemic issue</b>, and is defined by civil rights
+            leader Dr. Benjamin F. Chavis Jr. as the intentional
+            siting of polluting and waste facilities in communities primarily populated by African Americans, Latines,
+            Indigenous People, Asian Americans and Pacific Islanders, migrant farmworkers, and low-income workers.
+            Such communities are <b>disproportionately</b> exposed to pollutants, leading to increased risks of health
+            problems such as cancer and respiratory issues. <b>This is not a small problem—<em>75% of hazardous waste
+                    sites</em> in eight states are in
+                low-income communities of color.</b>
+        </p>
+
+        <div class="MapsAndGraphsImages">
+            <div class="PeopleOfColorPopulationMap">
+                <img src="Images/PeopleOfColorPopulationMap.png" alt="People of color population map" width="650px"
+                    height="auto" id="PeopleOfColorPopulationMapImage" onclick="myFunction(this)"
+                    style="cursor: pointer;">
+            </div>
+
+            <div class="EnvironmentalHazardsInMontgomeryMap">
+                <img src="Images/EnvironmentalHazardsInMontgomery .png"
+                    alt="Environmental hazards in Montgomery County map" width="500px" height="auto"
+                    id="EnvironmentalHazardsInMontgomeryMapImage" onclick="myFunction(this)" style="cursor: pointer;">
+            </div>
+            <div class="WaterContaminationGraph">
+                <img src="Images/WaterContaminationGraph.png"
+                    alt="Water Contamination Graph" width="500px" height="auto"
+                    id="WaterContaminationGraphImage" onclick="myFunction(this)" style="cursor: pointer;">
+            </div>
+        </div>
+    </div>
+    <div class="ImageEnlargeOnClickContainer" role="dialog" aria-modal="true" aria-label="Enlarged image">
+        <!-- Close the image -->
+        <button type="button" onclick="this.parentElement.style.display='none'" class="closebtn"
+            aria-label="Close enlarged image">&times;</button>
+
+        <!-- Expanded image -->
+        <img id="ExpandedImage" alt="">
+
+        <!-- Image text -->
+        <div id="ImageText"></div>
+        <script>
+            function myFunction(imgs) {
+                var expandImg = document.getElementById("ExpandedImage");
+                var imgText = document.getElementById("ImageText");
+                // Use the same src in the expanded image as the image being clicked on from the grid
+                expandImg.src = imgs.src;
+                imgText.textContent = imgs.alt;
+                // Show the container element (hidden with CSS)
+                expandImg.parentElement.style.display = "flex";
+            }</script>
+    </div>
+    <div id="MapsAndGraphsWaveDivider">
+        <img src="Images/WaveDivider.png" width="900px" height="150px">
+    </div>
+</body>
+
+</html>
